@@ -1,20 +1,76 @@
-<!doctype html><html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="icon" href="icon.png"><title>Confidentialité | Armstrong · Two Moons | Unifyr Labs</title><style>
-*{box-sizing:border-box}html{background:#07111c;color-scheme:dark;font:18px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#c9dceb}
-body{margin:0;background:radial-gradient(52rem 35rem at 90% 0,#153445 0,transparent 70%)}
-main,header,footer{max-width:52rem;margin:auto;padding:0 1.3rem}
-header,footer{display:flex;align-items:center;justify-content:space-between;gap:1.1rem;flex-wrap:wrap}
-header{padding-top:1.9rem}header img{border-radius:11px;width:48px;height:48px}
-nav{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}nav a{font-size:.94rem}
-h1,h2,summary{color:#fff3e1;line-height:1.19}h1{font-size:clamp(2.6rem,6vw,4.5rem);max-width:17ch;letter-spacing:-.048em;margin:.22em 0 .3em}
-h2{font-size:1.39rem;margin:2.2em 0 .45em;letter-spacing:-.018em}p{margin:.35rem 0 1.2rem;max-width:74ch}
-strong{color:#fff3e1}a{color:#93f7dc;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #ffb778;outline-offset:4px}
-.brand{display:flex;gap:.8em;align-items:center;text-decoration:none;color:#fff3e1;font-weight:740}
-.eyebrow{font:600 .79rem/1.5 ui-monospace,monospace;letter-spacing:.155em;color:#ffbc7d;margin-top:3.8rem}
-.lead{font-size:1.16rem;line-height:1.5;max-width:58ch}.address{display:inline-block;padding:.63em 1.08em;color:#122337;background:#ffbe80;border-radius:8px;font-weight:740;margin-top:.2rem;text-decoration:none}
-details{border-top:1px solid #31485d}summary{cursor:pointer;padding:1.25em 0;font-weight:680}details p{padding:0 1.5rem 0 1rem;border-left:3px solid #73e4ce}
-footer{margin-top:4rem;border-top:1px solid #31485d;padding-top:1.7rem;padding-bottom:2.8rem;font-size:.9rem}
-@media(max-width:500px){html{font-size:16px}header{padding-top:1rem}.eyebrow{margin-top:2.4rem}nav a{padding:.5em 0}}
-</style></head><body>
- <header><a class="brand" href="aide.html"><img alt="" src="icon.png">Armstrong · Two Moons</a><nav><a href="aide.html">Aide</a><a href="confidentialite.html">Confidentialité</a><a href="privacy.html" lang="en">English</a></nav></header>
- <main><p class="eyebrow">UNIFYR LABS &nbsp; / &nbsp; 26 DÉCEMBRE 2026</p><h1>Confidentialité</h1><p class="lead">Armstrong · Two Moons fonctionne hors ligne. Unifyr Labs ne recueille aucune donnée de jeu, ne fait aucun suivi et ne vend pas vos renseignements.</p><h2>Progression locale</h2><p>L’app conserve sur l’appareil les colonies, décisions, préférences, récompenses et une copie de secours. Les sauvegardes de l’appareil peuvent en conserver des copies. Supprimez l’app et ses données pour effacer le stockage local. Supprimez séparément les notes, fichiers exportés et sauvegardes que vous ne souhaitez plus conserver.</p><h2>Personnages et messages</h2><p>Les communications avec la Terre, le recrutement, les décisions politiques et le commerce sont simulés sur l’appareil. Le jeu ne comporte ni réseau social, ni clavardage, ni publicité, ni outil d’analyse, ni compte, ni achat intégré. Il n’utilise pas la caméra, le microphone, les contacts ou la position.</p><h2>Partage volontaire</h2><p>Si vous copiez un code ou envoyez une carte postale, vous choisissez la destination. La politique de confidentialité du destinataire s’applique. Une sauvegarde complète contient l’historique des deux colonies. Gardez-la privée. Unifyr Labs n’en reçoit aucune copie automatique.</p><h2>Demandes d’aide et de confidentialité</h2><p>Si vous écrivez à <a href="mailto:unifyrlabs@gmail.com">unifyrlabs@gmail.com</a>, nous utilisons votre adresse et le contenu fourni pour répondre à votre demande. Nos fournisseurs de messagerie respectifs traitent le courriel. Nous conservons la correspondance le temps nécessaire au traitement et au suivi, ou selon les exigences de la loi. Vous pouvez demander l’accès, la correction ou la suppression des renseignements, ou retirer votre consentement aux réponses, à la même adresse. Évitez d’inclure des codes privés ou des données personnelles inutiles.</p><h2>Ce site</h2><p>Ces pages ne comportent ni inscription, ni script d’analyse, ni témoin de suivi. Lorsque vous les consultez, l’hébergeur traite les données de connexion comme votre adresse IP pour assurer le fonctionnement et la sécurité du site. Il peut conserver des journaux techniques selon sa politique. Ces requêtes sont distinctes du jeu.</p></main>
- <footer>© 2026 Unifyr Labs <a href="mailto:unifyrlabs@gmail.com">unifyrlabs@gmail.com</a></footer></body></html>
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#06101b">
+  <meta name="description" content="Découvrez comment Armstrong: Above &amp; Below conserve votre partie sur votre appareil et comment joindre Unifyr Labs au sujet de vos renseignements personnels.">
+  <title>Politique de confidentialité | Armstrong: Above &amp; Below | Unifyr Labs</title>
+  <link rel="icon" href="icon.png">
+  <link rel="alternate" hreflang="fr-CA" href="confidentialite.html">
+  <link rel="alternate" hreflang="en-CA" href="privacy.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header id="top">
+    <a class="brand" href="aide.html"><img src="icon.png" width="46" height="46" alt=""><span lang="en">Armstrong: Above &amp; Below</span></a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="aide.html">Aide</a>
+      <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+      <a class="language" lang="en-CA" hreflang="en-CA" href="privacy.html"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>English</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1" class="policy">
+    <div class="hero">
+      <img src="Moonbase.jpg" alt="" width="1860" height="845">
+      <div class="intro">
+        <p class="overline">Unifyr Labs &nbsp; / &nbsp; <time datetime="2026-12-27">27 décembre 2026</time></p>
+        <h1>Confidentialité</h1>
+        <p>Armstrong fonctionne hors ligne. Unifyr Labs ne reçoit aucune donnée de jeu, ne suit pas vos activités et ne vend pas vos renseignements.</p>
+        
+      </div>
+    </div>
+    <div class="columns">
+      <nav class="jumps" aria-label="Dans cette page">
+        <a href="#play">Jeu hors ligne</a>
+        <a href="#saves">Sauvegardes</a>
+        <a href="#sharing">Partage</a>
+        <a href="#email">Courriels</a>
+        <a href="#site">Ce site</a>
+      </nav>
+      <article>
+        <section id="play">
+          <h2>Jouer hors ligne</h2>
+          <p>Le jeu solo <span lang="en">Armstrong: Above &amp; Below</span> simule l’équipage, les messages radio, le recrutement et le commerce sur votre appareil. Le jeu ne comporte ni compte, ni clavardage, ni publicité, ni outil d’analyse, ni achat intégré. Il n’accède pas à la caméra, au microphone, aux contacts ou à votre position.</p>
+        </section>
+        <section id="saves">
+          <h2>Votre progression et vos préférences</h2>
+          <p>L’app conserve sur votre appareil votre base, vos décisions, vos réglages, vos récompenses et une copie de secours. Selon vos réglages, les sauvegardes de l’appareil peuvent en conserver des copies.</p>
+          <p>Pour effacer votre progression locale, supprimez l’app et ses données. Supprimez séparément les notes, les fichiers exportés et les sauvegardes de l’appareil dont vous ne voulez plus.</p>
+        </section>
+        <section id="sharing">
+          <h2>Ce que vous choisissez de partager</h2>
+          <p>Vous décidez de copier un code, de partager une carte postale ou d’envoyer un défi. Une sauvegarde NG1 contient votre base et l’historique du récit, y compris le second plan, le cas échéant. Gardez-la privée. Si vous partagez du contenu, vous choisissez la destination. La politique de confidentialité de l’app ou du service destinataire s’applique. Unifyr Labs ne reçoit aucune copie automatique.</p>
+        </section>
+        <section id="email">
+          <h2>Aide et demandes de confidentialité</h2>
+          <p>Si vous écrivez à <a href="mailto:unifyrlabs@gmail.com">unifyrlabs@gmail.com</a>, nous utilisons votre adresse et les renseignements fournis pour répondre à votre demande. Nos fournisseurs de messagerie respectifs traitent le courriel. Nous conservons la correspondance le temps nécessaire pour traiter la demande et en assurer le suivi, ou selon les exigences de la loi.</p>
+          <p>À la même adresse, vous pouvez demander l’accès à vos renseignements, leur rectification ou leur suppression, ou retirer votre consentement à recevoir d’autres réponses. Veuillez omettre les codes de sauvegarde et les renseignements personnels sans lien avec votre demande.</p>
+        </section>
+        <section id="site">
+          <h2>Votre visite sur ce site</h2>
+          <p>Ces pages ne comportent ni inscription, ni script d’analyse, ni témoin de suivi. L’hébergeur traite les données de connexion, comme votre adresse IP, pour assurer le fonctionnement et la sécurité du site. Il peut conserver des journaux techniques selon sa propre politique. Votre visite du site est distincte de votre partie.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <span>© 2026 Unifyr Labs</span>
+    <a href="aide.html">Aide au jeu</a>
+    <a href="mailto:unifyrlabs@gmail.com">unifyrlabs@gmail.com</a>
+    <a href="#top">Haut de page</a>
+  </footer>
+</body>
+</html>
